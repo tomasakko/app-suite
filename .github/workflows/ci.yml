@@ -1,0 +1,83 @@
+# Checks every part of the suite on each push to main and each pull request.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  tokens:
+    name: tokens
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - run: npm ci
+      - name: Build tokens
+        run: npm run tokens
+      - name: Generated files match tokens/
+        run: |
+          git add -N . && git diff --exit-code || {
+            echo "::error::Generated token files are out of date. Run 'npm run tokens' and commit."; exit 1; }
+
+  flutter:
+    name: flutter
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [suite_tokens, suite_ui]
+    defaults:
+      run:
+        working-directory: packages/flutter/${{ matrix.package }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - run: flutter pub get
+      - name: Format
+        run: dart format --output=none --set-exit-if-changed lib test
+      - name: Analyze
+        run: flutter analyze
+      - name: Test
+        run: flutter test
+
+  angular:
+    name: angular
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/angular
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: packages/angular/package-lock.json
+      - run: npm ci
+      - name: Format
+        run: npx prettier --check projects
+      - name: Build
+        run: npx ng build suite-ui
+      - name: Test
+        run: npx ng test suite-ui --watch=false

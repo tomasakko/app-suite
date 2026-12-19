@@ -1,0 +1,41 @@
+# On a version tag (v0.1.0, ...): build the npm packages and attach them to a GitHub Release,
+# so apps can `npm i https://github.com/tomasakko/app-suite/releases/download/<tag>/<file>.tgz`.
+# Flutter apps use the tag directly as a git `ref:`.
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Versions match the tag
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          for f in packages/tokens-web/package.json packages/angular/projects/suite-ui/package.json; do
+            test "$(node -p "require('./$f').version")" = "$v" || { echo "::error::$f is not $v"; exit 1; }
+          done
+          for f in packages/flutter/*/pubspec.yaml; do
+            grep -q "^version: $v$" "$f" || { echo "::error::$f is not $v"; exit 1; }
+          done
+      - name: Pack tokens
+        run: mkdir -p out && npm pack ./packages/tokens-web --pack-destination out
+      - name: Build and pack the Angular library
+        working-directory: packages/angular
+        run: |
+          npm ci
+          npx ng build suite-ui
+          npm pack ./dist/suite-ui --pack-destination ../../out
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" out/*.tgz --title "$GITHUB_REF_NAME" --generate-notes

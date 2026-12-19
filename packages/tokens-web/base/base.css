@@ -1,0 +1,87 @@
+/*
+ * App suite base styles for any web app (Angular, React, Vue, ...). Hand-written, not generated.
+ * Load after the tokens:
+ *   @import '@tomasakko/suite-tokens/css/all.css';
+ *   @import '@tomasakko/suite-tokens/base/base.css';
+ * Icons use Material Symbols Outlined; load that font in index.html.
+ */
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-text);
+}
+
+/* The cyber theme paints its gradient and light rays behind every screen. */
+html[data-theme='cyber'] body {
+  background:
+    var(--effect-rays-glow) fixed,
+    var(--gradient-background) fixed;
+}
+
+html[data-theme='cyber'] body::before {
+  content: '';
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: var(--effect-rays-beams);
+  mask-image: var(--effect-rays-fade);
+  pointer-events: none;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Material Symbols glyph: put the icon name as the element's text. */
+.icon {
+  display: inline-block;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  overflow: hidden;
+  font-family: var(--font-family-icon);
+  font-size: 24px;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  direction: ltr;
+  font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.icon.filled {
+  font-variation-settings: 'FILL' 1;
+}
+
+/* Hidden on screen, still read by screen readers. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
