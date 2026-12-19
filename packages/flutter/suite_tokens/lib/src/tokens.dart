@@ -275,6 +275,13 @@ abstract final class Tokens {
   /// Side panel next to main content
   static const sizeSidePanel = 420.0;
 
+  /// Thick outline, e.g. a coin avatar ring
+  static const sizeStrokeThick = 2.0;
+
+  /// Drag handle on a bottom sheet
+  static const sizeHandleWidth = 40.0;
+  static const sizeHandleHeight = 4.0;
+
   /// Coin row background = coin colour at this opacity
   static const opacityCoinTintFill = 0.16;
 
