@@ -29,6 +29,9 @@ jobs:
           flutter-version: 3.50.3
           cache: true
       - run: npm ci
+      # dart format reads page_width from analysis_options.yaml, which needs resolved packages.
+      - name: Resolve Flutter packages
+        run: for p in packages/flutter/*/; do (cd "$p" && flutter pub get); done
       - name: Build tokens
         run: npm run tokens
       - name: Generated files match tokens/

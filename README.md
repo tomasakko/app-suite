@@ -83,7 +83,7 @@ for values in JS) until that framework has its own component library here.
 
 | Task | Command |
 |---|---|
-| Rebuild tokens after editing `tokens/` (needs Node 22 and Dart/Flutter on PATH) | `npm ci && npm run tokens` |
+| Rebuild tokens after editing `tokens/` (needs Node 22 and Flutter on PATH, and `flutter pub get` once in each `packages/flutter/*`) | `npm ci && npm run tokens` |
 | Flutter packages | `cd packages/flutter/suite_ui && flutter pub get && flutter analyze && flutter test` |
 | Angular library | `cd packages/angular && npm ci && npx ng build suite-ui && npx ng test suite-ui --watch=false` |
 
@@ -93,9 +93,8 @@ Generated files are committed (so git installs need no build step); CI fails whe
 
 1. Bump `version` in `packages/tokens-web/package.json`, `packages/angular/projects/suite-ui/package.json`
    and both `pubspec.yaml` files (keep them in step).
-2. Merge to `main`, then push a tag: `git tag v0.2.0 && git push origin v0.2.0`.
-3. The `release` workflow builds the npm tarballs and attaches them to a GitHub Release. Flutter apps
-   point `ref:` at the new tag.
+2. Merge to `main`. The `release` workflow sees a version without a release, creates the tag
+   `v<version>` and a GitHub Release with the npm tarballs attached. Flutter apps point `ref:` at the new tag.
 
 ### Adding an app to the suite
 

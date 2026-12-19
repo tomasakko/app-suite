@@ -65,6 +65,11 @@ void main() {
     });
   });
 
+  test('panelShape takes a smaller cut in cyber only', () {
+    expect((SuiteStyle.cyber.panelShape(cut: Tokens.cutMd) as CutCornerBorder).cut, Tokens.cutMd);
+    expect(SuiteStyle.rounded.panelShape(cut: Tokens.cutMd), isA<RoundedRectangleBorder>());
+  });
+
   group('SuiteBackground', () {
     testWidgets('paints light rays only in cyber', (tester) async {
       await tester.pumpWidget(_app(SuiteTheme.cyber(), const SizedBox()));

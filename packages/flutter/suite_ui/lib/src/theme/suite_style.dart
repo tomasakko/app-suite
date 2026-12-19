@@ -54,9 +54,10 @@ class SuiteStyle extends ThemeExtension<SuiteStyle> {
   /// Glow behind headings; empty for no glow.
   final List<Shadow> headingShadows;
 
-  /// The shape of panels, cards and sheets.
-  OutlinedBorder panelShape({BorderSide side = BorderSide.none}) => cutCorners
-      ? CutCornerBorder(cut: Tokens.cutLg, side: side)
+  /// The shape of panels, cards and sheets. [cut] overrides the corner cut
+  /// in cyber (default `Tokens.cutLg`); rounded themes ignore it.
+  OutlinedBorder panelShape({BorderSide side = BorderSide.none, double? cut}) => cutCorners
+      ? CutCornerBorder(cut: cut ?? Tokens.cutLg, side: side)
       : RoundedRectangleBorder(borderRadius: BorderRadius.circular(Tokens.radiusPanel), side: side);
 
   /// The shape of buttons and other small controls.

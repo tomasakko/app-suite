@@ -14,6 +14,7 @@ class SuitePanel extends StatelessWidget {
     required this.child,
     this.padding = const EdgeInsets.all(Tokens.space6),
     this.tint,
+    this.cut,
   });
 
   final Widget child;
@@ -21,6 +22,10 @@ class SuitePanel extends StatelessWidget {
 
   /// Optional brand colour, e.g. a coin's: fills at 16% with a 55% edge.
   final Color? tint;
+
+  /// Corner cut in the cyber theme (default `Tokens.cutLg`, e.g. `Tokens.cutMd`
+  /// for list rows). Rounded themes ignore it.
+  final double? cut;
 
   @override
   Widget build(BuildContext context) {
@@ -31,6 +36,7 @@ class SuitePanel extends StatelessWidget {
       decoration: ShapeDecoration(
         color: tint?.withValues(alpha: Tokens.opacityCoinTintFill) ?? colors.surface,
         shape: style.panelShape(
+          cut: cut,
           side: tint == null
               ? style.panelEdge
               : BorderSide(color: tint.withValues(alpha: Tokens.opacityCoinTintEdge)),
