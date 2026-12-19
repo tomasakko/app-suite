@@ -19,6 +19,7 @@ Future<T?> showSuiteSheet<T>({required BuildContext context, required WidgetBuil
   if (MediaQuery.sizeOf(context).width < Tokens.breakpointDesktop) {
     return showModalBottomSheet<T>(
       context: context,
+      useRootNavigator: true,
       isScrollControlled: true,
       useSafeArea: true,
       showDragHandle: true,
@@ -44,7 +45,14 @@ Future<T?> showSuiteSheet<T>({required BuildContext context, required WidgetBuil
         child: Material(
           color: colors.surfaceSolid,
           shape: Border(left: edge),
-          child: SafeArea(left: false, child: builder(context)),
+          // No drag handle here, so the header gets the room above it instead.
+          child: SafeArea(
+            left: false,
+            child: Padding(
+              padding: const EdgeInsets.only(top: Tokens.space6),
+              child: builder(context),
+            ),
+          ),
         ),
       ),
     ),
