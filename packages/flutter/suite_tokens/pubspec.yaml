@@ -1,0 +1,18 @@
+name: suite_tokens
+description: App suite design tokens for Flutter, generated from the suite's DTCG token files.
+version: 0.1.0
+publish_to: 'none'
+repository: https://github.com/tomasakko/app-suite
+
+environment:
+  sdk: ^3.14.0
+  flutter: '>=3.50.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

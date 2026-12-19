@@ -1,0 +1,23 @@
+name: suite_ui
+description: App suite Flutter components (theme, panels, background), built from the suite's component specs.
+version: 0.1.0
+publish_to: 'none'
+repository: https://github.com/tomasakko/app-suite
+
+environment:
+  sdk: ^3.14.0
+  flutter: '>=3.50.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  suite_tokens:
+    # Inside the suite repo the sibling package is used; apps get it through
+    # this same git dependency chain (see README).
+    path: ../suite_tokens
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

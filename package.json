@@ -1,0 +1,12 @@
+{
+  "name": "app-suite",
+  "private": true,
+  "description": "Toma's app suite: shared design tokens, component specs and one component library per framework.",
+  "type": "module",
+  "scripts": {
+    "tokens": "node tools/tokens/build.mjs && dart format packages/flutter/suite_tokens/lib packages/flutter/suite_ui/lib/src/theme/suite_colors.dart"
+  },
+  "devDependencies": {
+    "style-dictionary": "^5.0.0"
+  }
+}
