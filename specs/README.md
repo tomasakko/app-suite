@@ -30,6 +30,12 @@ A spec says **what** a component is, not how one framework draws it:
 | Navigation | [navigation.md](components/navigation.md) | ⏳ (in Dragon These Dungeons' shell) | ⏳ (in Crippled Toe's shell) |
 | Search bar | [search-bar.md](components/search-bar.md) | ⏳ (in Dragon These Dungeons) | ⏳ |
 | Panel tabs | [panel-tabs.md](components/panel-tabs.md) | ⏳ (in Dragon These Dungeons) | ⏳ |
+| Segmented control | [segmented-control.md](components/segmented-control.md) | ⏳ | ✅ `SuiteSegmentedControl` |
+| Message panel | [message-panel.md](components/message-panel.md) | ⏳ | ✅ `SuiteMessagePanel` |
+| Code block | [code-block.md](components/code-block.md) | ⏳ | ✅ `SuiteCodeBlock` |
+| Status dot | [status-dot.md](components/status-dot.md) | ⏳ | ✅ `SuiteStatusDot` |
+| Badge | [badge.md](components/badge.md) | ⏳ | ✅ `SuiteBadge` |
+| Notice | [notice.md](components/notice.md) | ⏳ | ✅ `SuiteNotice` |
 
 ✅ in the library · ⏳ spec only (or still inside one app)
 
