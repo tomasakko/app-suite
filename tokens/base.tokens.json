@@ -843,6 +843,26 @@
         "unit": "px"
       },
       "$description": "Side panel next to main content"
+    },
+    "stroke-thick": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "Thick outline, e.g. a coin avatar ring"
+    },
+    "handle-width": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$description": "Drag handle on a bottom sheet"
+    },
+    "handle-height": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
     }
   },
   "opacity": {
