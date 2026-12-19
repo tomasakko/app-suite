@@ -43,9 +43,6 @@ import { ThemeService } from './theme.service';
 
     summary {
       display: grid;
-      width: 44px;
-      height: 44px;
-      border-radius: 8px;
       color: var(--color-text);
       place-items: center;
       list-style: none;
