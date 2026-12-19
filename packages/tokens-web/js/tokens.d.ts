@@ -85,6 +85,8 @@ export const fontFamilyIcon: [string];
 export const fontFamilyDisplay: [string, string, string];
 /** Cyber theme: all other text, numbers included */
 export const fontFamilyBody: [string, string, string];
+/** Commands and code */
+export const fontFamilyMono: [string];
 export const fontWeightRegular: number;
 export const fontWeightMedium: number;
 export const fontWeightBold: number;
@@ -108,11 +110,16 @@ export const fontSizeMdPlus: string;
 export const fontSizeXlPlus: string;
 /** P&L headline */
 export const fontSizeHero: string;
+/** Big P&L amount */
+export const fontSizeJumbo: string;
 export const fontLetterSpacingTight: string;
 export const fontLetterSpacingNormal: string;
 export const fontLetterSpacingWide: string;
 /** Uppercase labels */
 export const fontLetterSpacingWider: string;
+export const fontLineHeightNone: number;
+/** Paragraphs and code */
+export const fontLineHeightRelaxed: number;
 export const space1: string;
 export const space2: string;
 export const space3: string;
@@ -209,11 +216,39 @@ export const sizeScreenWidth: string;
 export const sizeTouchTarget: string;
 export const sizeButtonHeight: string;
 export const sizeButtonHeightLg: string;
+/** Inline icons next to text */
+export const sizeIconSm: string;
+/** Icon buttons inside panels */
+export const sizeIconMd: string;
+/** Panel heading icons */
+export const sizeIconLg: string;
+/** Badge or logo at the start of a list row */
+export const sizeAvatar: string;
+/** Allocation donut */
+export const sizeDonut: string;
+/** Donut ring thickness */
+export const sizeDonutStroke: string;
+/** Legend colour square */
+export const sizeSwatch: string;
+/** Status dot */
+export const sizeDot: string;
+/** Thin progress bar */
+export const sizeProgress: string;
+/** Width of a numbered list marker */
+export const sizeListMarker: string;
+/** Widest a screen's content gets */
+export const sizeContentMax: string;
+/** Widest a lone message panel gets */
+export const sizePanelMax: string;
+/** Side panel next to main content */
+export const sizeSidePanel: string;
 /** Coin row background = coin colour at this opacity */
 export const opacityCoinTintFill: number;
 /** Coin row 1px edge */
 export const opacityCoinTintEdge: number;
 export const opacityDisabled: number;
+/** Glow and soft fills in a semantic colour */
+export const opacityGlow: number;
 export const cutSm: string;
 export const cutMd: string;
 export const cutLg: string;
@@ -257,3 +292,11 @@ export const effectRaysBeams: string;
 export const effectRaysGlow: string;
 /** Mask for the beams: opaque to stops[0], half at stops[1], gone at stops[2] (px from origin) */
 export const effectRaysFade: string;
+/** From here, side-by-side sections */
+export const breakpointSplit: string;
+/** From here, desktop layout: side nav instead of bottom nav */
+export const breakpointDesktop: string;
+/** Glow behind big numbers */
+export const blurGlow: string;
+/** Glow around status dots */
+export const blurDot: string;

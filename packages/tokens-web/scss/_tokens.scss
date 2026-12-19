@@ -55,6 +55,7 @@ $font-family-ui: 'Kiwi Maru', Georgia, serif;
 $font-family-icon: 'Material Symbols Outlined';
 $font-family-display: Silkscreen, system-ui, sans-serif; // Cyber theme headings ONLY (not numbers)
 $font-family-body: 'Chakra Petch', system-ui, sans-serif; // Cyber theme: all other text, numbers included
+$font-family-mono: monospace; // Commands and code
 $font-weight-regular: 400;
 $font-weight-medium: 500;
 $font-weight-bold: 700;
@@ -72,10 +73,13 @@ $font-size-display: 40px;
 $font-size-md-plus: 15px; // Cyber list rows, buttons
 $font-size-xl-plus: 22px;
 $font-size-hero: 34px; // P&L headline
+$font-size-jumbo: 44px; // Big P&L amount
 $font-letter-spacing-tight: 0.04em;
 $font-letter-spacing-normal: 0.06em;
 $font-letter-spacing-wide: 0.08em;
 $font-letter-spacing-wider: 0.12em; // Uppercase labels
+$font-line-height-none: 1;
+$font-line-height-relaxed: 1.5; // Paragraphs and code
 $space-1: 2px;
 $space-2: 4px;
 $space-3: 6px;
@@ -114,9 +118,23 @@ $size-screen-width: 390px; // Design frame width (mobile)
 $size-touch-target: 44px;
 $size-button-height: 48px;
 $size-button-height-lg: 52px;
+$size-icon-sm: 16px; // Inline icons next to text
+$size-icon-md: 18px; // Icon buttons inside panels
+$size-icon-lg: 22px; // Panel heading icons
+$size-avatar: 40px; // Badge or logo at the start of a list row
+$size-donut: 132px; // Allocation donut
+$size-donut-stroke: 12px; // Donut ring thickness
+$size-swatch: 10px; // Legend colour square
+$size-dot: 6px; // Status dot
+$size-progress: 2px; // Thin progress bar
+$size-list-marker: 22px; // Width of a numbered list marker
+$size-content-max: 1100px; // Widest a screen's content gets
+$size-panel-max: 640px; // Widest a lone message panel gets
+$size-side-panel: 420px; // Side panel next to main content
 $opacity-coin-tint-fill: 0.16; // Coin row background = coin colour at this opacity
 $opacity-coin-tint-edge: 0.55; // Coin row 1px edge
 $opacity-disabled: 0.55;
+$opacity-glow: 0.35; // Glow and soft fills in a semantic colour
 $cut-sm: 6px;
 $cut-md: 8px;
 $cut-lg: 14px;
@@ -131,3 +149,7 @@ $gradient-background: linear-gradient(160deg, #061033 0%, #030a22 40%, #01040f 1
 $effect-rays-beams: conic-gradient(from 0deg at -180px -260px, transparent 0deg, transparent 122.8deg, rgba(150,210,255,0.2) 124deg, transparent 125.2deg, transparent 132.3deg, rgba(150,210,255,0.12) 133deg, transparent 133.7deg, transparent 139.4deg, rgba(150,210,255,0.18) 141deg, transparent 142.6deg, transparent 151.1deg, rgba(150,210,255,0.1) 152deg, transparent 152.9deg, transparent 158.7deg, rgba(150,210,255,0.14) 160deg, transparent 161.3deg, transparent 360deg); // Thin beams: a conic gradient around origin; angle/spread in degrees, opacity of color
 $effect-rays-glow: radial-gradient(circle at -180px -260px, rgba(70,150,255,0.161), rgba(40,90,210,0.051) 420px, transparent 640px); // Soft radial glow around origin
 $effect-rays-fade: radial-gradient(circle at -180px -260px, #000 300px, rgba(0,0,0,0.5) 750px, transparent 1100px); // Mask for the beams: opaque to stops[0], half at stops[1], gone at stops[2] (px from origin)
+$breakpoint-split: 760px; // From here, side-by-side sections
+$breakpoint-desktop: 840px; // From here, desktop layout: side nav instead of bottom nav
+$blur-glow: 18px; // Glow behind big numbers
+$blur-dot: 6px; // Glow around status dots
