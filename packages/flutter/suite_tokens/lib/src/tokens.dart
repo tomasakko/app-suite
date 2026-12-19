@@ -116,6 +116,9 @@ abstract final class Tokens {
 
   /// Cyber theme: all other text, numbers included
   static const fontFamilyBody = 'Chakra Petch';
+
+  /// Commands and code
+  static const fontFamilyMono = 'monospace';
   static const fontWeightRegular = FontWeight.w400;
   static const fontWeightMedium = FontWeight.w500;
   static const fontWeightBold = FontWeight.w700;
@@ -145,12 +148,19 @@ abstract final class Tokens {
 
   /// P&L headline
   static const fontSizeHero = 34.0;
+
+  /// Big P&L amount
+  static const fontSizeJumbo = 44.0;
   static const fontLetterSpacingTight = 0.04;
   static const fontLetterSpacingNormal = 0.06;
   static const fontLetterSpacingWide = 0.08;
 
   /// Uppercase labels
   static const fontLetterSpacingWider = 0.12;
+  static const fontLineHeightNone = 1.0;
+
+  /// Paragraphs and code
+  static const fontLineHeightRelaxed = 1.5;
   static const space1 = 2.0;
   static const space2 = 4.0;
   static const space3 = 6.0;
@@ -226,12 +236,54 @@ abstract final class Tokens {
   static const sizeButtonHeight = 48.0;
   static const sizeButtonHeightLg = 52.0;
 
+  /// Inline icons next to text
+  static const sizeIconSm = 16.0;
+
+  /// Icon buttons inside panels
+  static const sizeIconMd = 18.0;
+
+  /// Panel heading icons
+  static const sizeIconLg = 22.0;
+
+  /// Badge or logo at the start of a list row
+  static const sizeAvatar = 40.0;
+
+  /// Allocation donut
+  static const sizeDonut = 132.0;
+
+  /// Donut ring thickness
+  static const sizeDonutStroke = 12.0;
+
+  /// Legend colour square
+  static const sizeSwatch = 10.0;
+
+  /// Status dot
+  static const sizeDot = 6.0;
+
+  /// Thin progress bar
+  static const sizeProgress = 2.0;
+
+  /// Width of a numbered list marker
+  static const sizeListMarker = 22.0;
+
+  /// Widest a screen's content gets
+  static const sizeContentMax = 1100.0;
+
+  /// Widest a lone message panel gets
+  static const sizePanelMax = 640.0;
+
+  /// Side panel next to main content
+  static const sizeSidePanel = 420.0;
+
   /// Coin row background = coin colour at this opacity
   static const opacityCoinTintFill = 0.16;
 
   /// Coin row 1px edge
   static const opacityCoinTintEdge = 0.55;
   static const opacityDisabled = 0.55;
+
+  /// Glow and soft fills in a semantic colour
+  static const opacityGlow = 0.35;
   static const cutSm = 6.0;
   static const cutMd = 8.0;
   static const cutLg = 14.0;
@@ -293,4 +345,16 @@ abstract final class Tokens {
 
   /// Mask for the beams: opaque to stops[0], half at stops[1], gone at stops[2] (px from origin)
   static const effectRaysFade = (origin: Offset(-180.0, -260.0), stops: [300.0, 750.0, 1100.0]);
+
+  /// From here, side-by-side sections
+  static const breakpointSplit = 760.0;
+
+  /// From here, desktop layout: side nav instead of bottom nav
+  static const breakpointDesktop = 840.0;
+
+  /// Glow behind big numbers
+  static const blurGlow = 18.0;
+
+  /// Glow around status dots
+  static const blurDot = 6.0;
 }
