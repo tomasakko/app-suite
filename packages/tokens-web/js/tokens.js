@@ -183,6 +183,9 @@ export const sizeListMarker = "22px"; // Width of a numbered list marker
 export const sizeContentMax = "1100px"; // Widest a screen's content gets
 export const sizePanelMax = "640px"; // Widest a lone message panel gets
 export const sizeSidePanel = "420px"; // Side panel next to main content
+export const sizeStrokeThick = "2px"; // Thick outline, e.g. a coin avatar ring
+export const sizeHandleWidth = "40px"; // Drag handle on a bottom sheet
+export const sizeHandleHeight = "4px";
 export const opacityCoinTintFill = 0.16; // Coin row background = coin colour at this opacity
 export const opacityCoinTintEdge = 0.55; // Coin row 1px edge
 export const opacityDisabled = 0.55;

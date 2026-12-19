@@ -242,6 +242,11 @@ export const sizeContentMax: string;
 export const sizePanelMax: string;
 /** Side panel next to main content */
 export const sizeSidePanel: string;
+/** Thick outline, e.g. a coin avatar ring */
+export const sizeStrokeThick: string;
+/** Drag handle on a bottom sheet */
+export const sizeHandleWidth: string;
+export const sizeHandleHeight: string;
 /** Coin row background = coin colour at this opacity */
 export const opacityCoinTintFill: number;
 /** Coin row 1px edge */
