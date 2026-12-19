@@ -40,7 +40,7 @@ dependencies:
     git:
       url: https://github.com/tomasakko/app-suite.git
       path: packages/flutter/suite_ui
-      ref: v0.2.0
+      ref: v0.3.0
 ```
 
 ```dart
@@ -61,8 +61,8 @@ under those family names.
 Each release attaches the npm packages as tarballs:
 
 ```bash
-npm i https://github.com/tomasakko/app-suite/releases/download/v0.2.0/tomasakko-suite-tokens-0.2.0.tgz
-npm i https://github.com/tomasakko/app-suite/releases/download/v0.2.0/tomasakko-suite-ui-angular-0.2.0.tgz  # Angular only
+npm i https://github.com/tomasakko/app-suite/releases/download/v0.3.0/tomasakko-suite-tokens-0.3.0.tgz
+npm i https://github.com/tomasakko/app-suite/releases/download/v0.3.0/tomasakko-suite-ui-angular-0.3.0.tgz  # Angular only
 ```
 
 ```css

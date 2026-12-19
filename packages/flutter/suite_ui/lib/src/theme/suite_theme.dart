@@ -85,6 +85,10 @@ abstract final class SuiteTheme {
         margin: EdgeInsets.zero,
         shape: s.panelShape(side: s.panelEdge),
       ),
+      bottomSheetTheme: BottomSheetThemeData(
+        dragHandleColor: c.accent,
+        dragHandleSize: const Size(Tokens.sizeHandleWidth, Tokens.sizeHandleHeight),
+      ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
           backgroundColor: c.accent,

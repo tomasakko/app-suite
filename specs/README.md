@@ -36,6 +36,8 @@ A spec says **what** a component is, not how one framework draws it:
 | Status dot | [status-dot.md](components/status-dot.md) | ⏳ | ✅ `SuiteStatusDot` |
 | Badge | [badge.md](components/badge.md) | ⏳ | ✅ `SuiteBadge` |
 | Notice | [notice.md](components/notice.md) | ⏳ | ✅ `SuiteNotice` |
+| Icon button | [icon-button.md](components/icon-button.md) | ⏳ | ✅ `SuiteIconButton` |
+| Sheet | [sheet.md](components/sheet.md) | ⏳ | ✅ `showSuiteSheet`, `SuiteSheetHeader` |
 
 ✅ in the library · ⏳ spec only (or still inside one app)
 

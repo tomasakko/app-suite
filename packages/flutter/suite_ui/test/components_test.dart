@@ -94,4 +94,64 @@ void main() {
     await tester.tap(find.byTooltip('Copy it'));
     expect(copied, 'dotnet run');
   });
+
+  for (final id in suiteThemeIds) {
+    testWidgets('SuiteIconButton in $id is labelled, tappable and shows its count', (tester) async {
+      var taps = 0;
+      await tester.pumpWidget(
+        _app(
+          id,
+          SuiteIconButton(icon: Icons.article, label: 'News', count: 12, onPressed: () => taps++),
+        ),
+      );
+      await tester.tap(find.byTooltip('News'));
+      expect(taps, 1);
+      expect(find.text('9+'), findsOneWidget);
+      expect(tester.getSize(find.byType(IconButton)), const Size.square(Tokens.sizeTouchTarget));
+    });
+  }
+
+  Future<void> openSheet(WidgetTester tester, Size screen) async {
+    tester.view.physicalSize = screen;
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: SuiteTheme.cyber(),
+        home: Builder(
+          builder: (context) => TextButton(
+            onPressed: () => showSuiteSheet<void>(
+              context: context,
+              builder: (_) => const SuiteSheetHeader(title: 'BTC news', subtitle: '3 articles'),
+            ),
+            child: const Text('open'),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('open'));
+    await tester.pumpAndSettle();
+  }
+
+  testWidgets('showSuiteSheet is a bottom sheet on phones and closes from its header', (
+    tester,
+  ) async {
+    await openSheet(tester, const Size(390, 844));
+    expect(find.byType(BottomSheet), findsOneWidget);
+    expect(find.text('3 articles'), findsOneWidget);
+
+    await tester.tap(find.byTooltip('Close'));
+    await tester.pumpAndSettle();
+    expect(find.text('BTC news'), findsNothing);
+  });
+
+  testWidgets('showSuiteSheet is a side panel on the right on desktop', (tester) async {
+    await openSheet(tester, const Size(1440, 900));
+    expect(find.byType(BottomSheet), findsNothing);
+    final panel = tester.getRect(
+      find.ancestor(of: find.byType(SuiteSheetHeader), matching: find.byType(SizedBox)).first,
+    );
+    expect(panel.width, Tokens.sizeSidePanel);
+    expect(panel.right, 1440);
+  });
 }
