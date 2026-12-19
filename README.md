@@ -83,7 +83,7 @@ for values in JS) until that framework has its own component library here.
 
 | Task | Command |
 |---|---|
-| Rebuild tokens after editing `tokens/` (needs Node 22 and Dart/Flutter on PATH) | `npm ci && npm run tokens` |
+| Rebuild tokens after editing `tokens/` (needs Node 22 and Flutter on PATH, and `flutter pub get` once in each `packages/flutter/*`) | `npm ci && npm run tokens` |
 | Flutter packages | `cd packages/flutter/suite_ui && flutter pub get && flutter analyze && flutter test` |
 | Angular library | `cd packages/angular && npm ci && npx ng build suite-ui && npx ng test suite-ui --watch=false` |
 
