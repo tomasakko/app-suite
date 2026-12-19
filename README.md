@@ -93,9 +93,8 @@ Generated files are committed (so git installs need no build step); CI fails whe
 
 1. Bump `version` in `packages/tokens-web/package.json`, `packages/angular/projects/suite-ui/package.json`
    and both `pubspec.yaml` files (keep them in step).
-2. Merge to `main`, then push a tag: `git tag v0.2.0 && git push origin v0.2.0`.
-3. The `release` workflow builds the npm tarballs and attaches them to a GitHub Release. Flutter apps
-   point `ref:` at the new tag.
+2. Merge to `main`. The `release` workflow sees a version without a release, creates the tag
+   `v<version>` and a GitHub Release with the npm tarballs attached. Flutter apps point `ref:` at the new tag.
 
 ### Adding an app to the suite
 
