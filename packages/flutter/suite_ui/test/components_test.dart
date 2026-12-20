@@ -34,6 +34,43 @@ void main() {
         expect(tester.getSemantics(find.text('1D')).flagsCollection.isSelected, Tristate.isTrue);
       });
 
+      testWidgets('SuiteSwitch flips and reads as a toggle', (tester) async {
+        bool? changed;
+        await tester.pumpWidget(
+          _app(
+            id,
+            SuiteSwitch(value: false, onChanged: (v) => changed = v, semanticLabel: 'Alert'),
+          ),
+        );
+        await tester.tap(find.byType(SuiteSwitch));
+        expect(changed, isTrue);
+        expect(
+          tester.getSemantics(find.byType(SuiteSwitch)).flagsCollection.isToggled,
+          Tristate.isFalse,
+        );
+      });
+
+      testWidgets('SuiteChoiceChips reports the tapped value', (tester) async {
+        int? picked;
+        await tester.pumpWidget(
+          _app(
+            id,
+            SuiteChoiceChips<int>(
+              semanticLabel: 'Amount',
+              choices: const [
+                SuiteChoice(value: 25, label: '€25'),
+                SuiteChoice(value: 50, label: '€50', tone: Color(0xFFF7931A)),
+              ],
+              selected: 25,
+              onChanged: (v) => picked = v,
+            ),
+          ),
+        );
+        await tester.tap(find.text('€50'));
+        expect(picked, 50);
+        expect(tester.getSemantics(find.text('€25')).flagsCollection.isSelected, Tristate.isTrue);
+      });
+
       testWidgets('SuiteMessagePanel shows text and its buttons', (tester) async {
         var tapped = 0;
         await tester.pumpWidget(
