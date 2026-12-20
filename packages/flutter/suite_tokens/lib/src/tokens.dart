@@ -282,6 +282,11 @@ abstract final class Tokens {
   static const sizeHandleWidth = 40.0;
   static const sizeHandleHeight = 4.0;
 
+  /// Switch track
+  static const sizeSwitchWidth = 46.0;
+  static const sizeSwitchHeight = 26.0;
+  static const sizeSwitchThumb = 18.0;
+
   /// Coin row background = coin colour at this opacity
   static const opacityCoinTintFill = 0.16;
 

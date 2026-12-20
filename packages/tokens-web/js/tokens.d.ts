@@ -247,6 +247,10 @@ export const sizeStrokeThick: string;
 /** Drag handle on a bottom sheet */
 export const sizeHandleWidth: string;
 export const sizeHandleHeight: string;
+/** Switch track */
+export const sizeSwitchWidth: string;
+export const sizeSwitchHeight: string;
+export const sizeSwitchThumb: string;
 /** Coin row background = coin colour at this opacity */
 export const opacityCoinTintFill: number;
 /** Coin row 1px edge */
