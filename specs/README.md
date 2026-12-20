@@ -38,6 +38,8 @@ A spec says **what** a component is, not how one framework draws it:
 | Notice | [notice.md](components/notice.md) | ⏳ | ✅ `SuiteNotice` |
 | Icon button | [icon-button.md](components/icon-button.md) | ⏳ | ✅ `SuiteIconButton` |
 | Sheet | [sheet.md](components/sheet.md) | ⏳ | ✅ `showSuiteSheet`, `SuiteSheetHeader` |
+| Switch | [switch.md](components/switch.md) | ⏳ | ✅ `SuiteSwitch` |
+| Choice chips | [choice-chips.md](components/choice-chips.md) | ⏳ | ✅ `SuiteChoiceChips` |
 
 ✅ in the library · ⏳ spec only (or still inside one app)
 

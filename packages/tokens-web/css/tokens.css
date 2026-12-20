@@ -136,6 +136,9 @@
   --size-stroke-thick: 2px; /** Thick outline, e.g. a coin avatar ring */
   --size-handle-width: 40px; /** Drag handle on a bottom sheet */
   --size-handle-height: 4px;
+  --size-switch-width: 46px; /** Switch track */
+  --size-switch-height: 26px;
+  --size-switch-thumb: 18px;
   --opacity-coin-tint-fill: 0.16; /** Coin row background = coin colour at this opacity */
   --opacity-coin-tint-edge: 0.55; /** Coin row 1px edge */
   --opacity-disabled: 0.55;

@@ -120,6 +120,18 @@ abstract final class SuiteTheme {
           borderSide: BorderSide(color: c.focus),
         ),
       ),
+      sliderTheme: SliderThemeData(
+        activeTrackColor: c.accent,
+        inactiveTrackColor: c.track,
+        thumbColor: c.accent,
+        overlayColor: c.highlight,
+        valueIndicatorColor: c.surfaceSolid,
+        valueIndicatorTextStyle: textTheme.labelMedium,
+      ),
+      progressIndicatorTheme: ProgressIndicatorThemeData(
+        color: c.accent,
+        linearTrackColor: c.track,
+      ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: c.nav,
         indicatorColor: c.highlight,
