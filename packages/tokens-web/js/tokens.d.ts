@@ -228,6 +228,13 @@ export const sizeAvatar: string;
 export const sizeDonut: string;
 /** Donut ring thickness */
 export const sizeDonutStroke: string;
+/** Small price line inside a list row */
+export const sizeSparklineWidth: string;
+export const sizeSparklineHeight: string;
+/** Price chart in a sheet or panel */
+export const sizeChartHeight: string;
+/** Marker on the point a chart is showing */
+export const sizeChartDot: string;
 /** Legend colour square */
 export const sizeSwatch: string;
 /** Status dot */
