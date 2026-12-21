@@ -254,6 +254,16 @@ abstract final class Tokens {
   /// Donut ring thickness
   static const sizeDonutStroke = 12.0;
 
+  /// Small price line inside a list row
+  static const sizeSparklineWidth = 72.0;
+  static const sizeSparklineHeight = 28.0;
+
+  /// Price chart in a sheet or panel
+  static const sizeChartHeight = 200.0;
+
+  /// Marker on the point a chart is showing
+  static const sizeChartDot = 8.0;
+
   /// Legend colour square
   static const sizeSwatch = 10.0;
 
