@@ -795,6 +795,33 @@
       },
       "$description": "Donut ring thickness"
     },
+    "sparkline-width": {
+      "$value": {
+        "value": 72,
+        "unit": "px"
+      },
+      "$description": "Small price line inside a list row"
+    },
+    "sparkline-height": {
+      "$value": {
+        "value": 28,
+        "unit": "px"
+      }
+    },
+    "chart-height": {
+      "$value": {
+        "value": 200,
+        "unit": "px"
+      },
+      "$description": "Price chart in a sheet or panel"
+    },
+    "chart-dot": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "Marker on the point a chart is showing"
+    },
     "swatch": {
       "$value": {
         "value": 10,

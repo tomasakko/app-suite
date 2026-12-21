@@ -1,6 +1,6 @@
 name: suite_ui
 description: App suite Flutter components (theme, panels, background), built from the suite's component specs.
-version: 0.4.0
+version: 0.5.0
 publish_to: 'none'
 repository: https://github.com/tomasakko/app-suite
 
