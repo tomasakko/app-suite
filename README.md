@@ -5,8 +5,8 @@ like part of one family, whatever framework it's built in.
 
 | App | Framework | Theme(s) | Repo |
 |---|---|---|---|
-| Dragon These Dungeons | Angular | grey (default), bordeaux, dark-blue | [`tomasakko/dndBattlemap`](https://github.com/tomasakko/dndBattlemap) |
-| Crippled Toe | Flutter | cyber | `tomasakko/crippled-toe` (private) |
+| Dragon These Dungeons | Angular | grey (default), bordeaux, dark-blue | [`tomasakko/Dragon-deez-Dungeons`](https://github.com/tomasakko/Dragon-deez-Dungeons) |
+| Crippled Toe | Flutter | cyber | [`tomasakko/crippled-toe`](https://github.com/tomasakko/crippled-toe) |
 
 ## How it fits together
 
