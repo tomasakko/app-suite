@@ -18,18 +18,18 @@ abstract final class DarkBlueTokens {
   static const colorScrim = Color(0x80000000);
   static const colorTextSecondary = Color(0xFFD9D9D9);
   static const colorTextMuted = Color(0xFFA5B3CB);
-  static const colorAccent = Color(0xFF45608F);
-  static const colorAccentAlt = Color(0xFF45608F);
-  static const colorOnAccent = Color(0xFFFFFFFF);
+  static const colorAccent = Color(0xFF76CDF5);
+  static const colorAccentAlt = Color(0xFFC3B1FA);
+  static const colorOnAccent = Color(0xFF121B2C);
   static const colorSurfaceSolid = Color(0xFF28395A);
   static const colorNav = Color(0xFF121B2C);
   static const colorTrack = Color(0xFF28395A);
-  static const colorGain = Color(0xFF5FD49A);
-  static const colorGainBg = Color(0x1F5FD49A);
-  static const colorLoss = Color(0xFFFF8A7A);
-  static const colorLossBg = Color(0x1FFF8A7A);
-  static const colorWarning = Color(0xFFFFD166);
-  static const colorWarningBg = Color(0x1FFFD166);
+  static const colorGain = Color(0xFF6FDCB4);
+  static const colorGainBg = Color(0x1F6FDCB4);
+  static const colorLoss = Color(0xFFFF9A9F);
+  static const colorLossBg = Color(0x1FFF9A9F);
+  static const colorWarning = Color(0xFFF7D070);
+  static const colorWarningBg = Color(0x1FF7D070);
   static const colorFocus = Color(0xFFFFFFFF);
 
   /// Headings in shared components

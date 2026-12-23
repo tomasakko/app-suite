@@ -50,13 +50,13 @@
       "$value": "{color.navy.300}"
     },
     "accent": {
-      "$value": "{color.navy.400}"
+      "$value": "#76cdf5"
     },
     "accent-alt": {
-      "$value": "{color.navy.400}"
+      "$value": "#c3b1fa"
     },
     "on-accent": {
-      "$value": "{color.grey.0}"
+      "$value": "{color.navy.900}"
     },
     "surface-solid": {
       "$value": "{color.navy.600}"
@@ -68,22 +68,22 @@
       "$value": "{color.navy.600}"
     },
     "gain": {
-      "$value": "#5fd49a"
+      "$value": "#6fdcb4"
     },
     "gain-bg": {
-      "$value": "#5fd49a1f"
+      "$value": "#6fdcb41f"
     },
     "loss": {
-      "$value": "#ff8a7a"
+      "$value": "#ff9a9f"
     },
     "loss-bg": {
-      "$value": "#ff8a7a1f"
+      "$value": "#ff9a9f1f"
     },
     "warning": {
-      "$value": "#ffd166"
+      "$value": "#f7d070"
     },
     "warning-bg": {
-      "$value": "#ffd1661f"
+      "$value": "#f7d0701f"
     },
     "focus": {
       "$value": "{color.grey.0}"

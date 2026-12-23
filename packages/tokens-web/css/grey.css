@@ -17,18 +17,18 @@
   --color-scrim: rgba(0, 0, 0, 0.5);
   --color-text-secondary: #d9d9d9;
   --color-text-muted: #b7b7b7;
-  --color-accent: #929292;
-  --color-accent-alt: #929292;
-  --color-on-accent: #ffffff;
+  --color-accent: #ffb866;
+  --color-accent-alt: #8fdcd0;
+  --color-on-accent: #2d2d2d;
   --color-surface-solid: #626262;
   --color-nav: #2d2d2d;
   --color-track: #626262;
-  --color-gain: #5fd49a;
-  --color-gain-bg: rgba(95, 212, 154, 0.12);
-  --color-loss: #ff8a7a;
-  --color-loss-bg: rgba(255, 138, 122, 0.12);
-  --color-warning: #ffd166;
-  --color-warning-bg: rgba(255, 209, 102, 0.12);
+  --color-gain: #8fe0a0;
+  --color-gain-bg: rgba(143, 224, 160, 0.12);
+  --color-loss: #ffb3a6;
+  --color-loss-bg: rgba(255, 179, 166, 0.12);
+  --color-warning: #ffd866;
+  --color-warning-bg: rgba(255, 216, 102, 0.12);
   --color-focus: #ffffff;
   --font-heading: 'Kiwi Maru', Georgia, serif; /** Headings in shared components */
   --font-text: 'Kiwi Maru', Georgia, serif; /** All other text in shared components */
