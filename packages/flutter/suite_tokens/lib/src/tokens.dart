@@ -108,7 +108,7 @@ abstract final class Tokens {
 
   /// Recessive grid lines
   static const colorChartGrid = Color(0x1F00E5FF);
-  static const fontFamilyUi = 'Kiwi Maru';
+  static const fontFamilyUi = 'Nunito';
   static const fontFamilyIcon = 'Material Symbols Outlined';
 
   /// Cyber theme headings ONLY (not numbers)

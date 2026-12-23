@@ -29,5 +29,5 @@ export const colorLossBg = "rgba(255, 179, 166, 0.12)";
 export const colorWarning = "#ffd866";
 export const colorWarningBg = "rgba(255, 216, 102, 0.12)";
 export const colorFocus = "#ffffff";
-export const fontHeading = ["Kiwi Maru", "Georgia", "serif"]; // Headings in shared components
-export const fontText = ["Kiwi Maru", "Georgia", "serif"]; // All other text in shared components
+export const fontHeading = ["Nunito", "system-ui", "sans-serif"]; // Headings in shared components
+export const fontText = ["Nunito", "system-ui", "sans-serif"]; // All other text in shared components

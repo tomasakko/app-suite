@@ -40,7 +40,7 @@ dependencies:
     git:
       url: https://github.com/tomasakko/app-suite.git
       path: packages/flutter/suite_ui
-      ref: v0.6.0
+      ref: v0.7.0
 ```
 
 ```dart
@@ -53,7 +53,7 @@ MaterialApp(
 // In widgets: SuiteColors.of(context).gain, SuiteStyle.of(context).panelShape(), SuitePanel(...)
 ```
 
-The app bundles the fonts its theme uses (cyber: Silkscreen + Chakra Petch; the others: Kiwi Maru)
+The app bundles the fonts its theme uses (cyber: Silkscreen + Chakra Petch; the others: Nunito)
 under those family names.
 
 ### Angular (and any other web app)
@@ -61,8 +61,8 @@ under those family names.
 Each release attaches the npm packages as tarballs:
 
 ```bash
-npm i https://github.com/tomasakko/app-suite/releases/download/v0.6.0/tomasakko-suite-tokens-0.6.0.tgz
-npm i https://github.com/tomasakko/app-suite/releases/download/v0.6.0/tomasakko-suite-ui-angular-0.6.0.tgz  # Angular only
+npm i https://github.com/tomasakko/app-suite/releases/download/v0.7.0/tomasakko-suite-tokens-0.7.0.tgz
+npm i https://github.com/tomasakko/app-suite/releases/download/v0.7.0/tomasakko-suite-ui-angular-0.7.0.tgz  # Angular only
 ```
 
 ```css

@@ -18,6 +18,6 @@ void main() {
   test('grey keeps the Dragon These Dungeons colours', () {
     expect(GreyTokens.colorBg, const Color(0xFF2D2D2D));
     expect(GreyTokens.colorSurface, const Color(0xFF626262));
-    expect(GreyTokens.fontText, 'Kiwi Maru');
+    expect(GreyTokens.fontText, 'Nunito');
   });
 }

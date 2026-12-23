@@ -17,12 +17,12 @@ void main() {
       });
     }
 
-    test('cyber uses cut corners and its fonts, the rest rounded corners and Kiwi Maru', () {
+    test('cyber uses cut corners and its fonts, the rest rounded corners and Nunito', () {
       expect(SuiteTheme.cyber().cardTheme.shape, isA<CutCornerBorder>());
       expect(SuiteTheme.cyber().textTheme.bodyMedium?.fontFamily, 'Chakra Petch');
       expect(SuiteTheme.cyber().textTheme.headlineSmall?.fontFamily, 'Silkscreen');
       expect(SuiteTheme.grey().cardTheme.shape, isA<RoundedRectangleBorder>());
-      expect(SuiteTheme.grey().textTheme.headlineSmall?.fontFamily, 'Kiwi Maru');
+      expect(SuiteTheme.grey().textTheme.headlineSmall?.fontFamily, 'Nunito');
     });
 
     test('unknown ids fall back to grey', () {
