@@ -203,9 +203,9 @@
       "$type": "fontFamily",
       "ui": {
         "$value": [
-          "Kiwi Maru",
-          "Georgia",
-          "serif"
+          "Nunito",
+          "system-ui",
+          "sans-serif"
         ]
       },
       "icon": {
