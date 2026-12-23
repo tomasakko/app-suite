@@ -1,6 +1,6 @@
 {
   "name": "@tomasakko/suite-tokens",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "App suite design tokens for the web: CSS variables, SCSS and ES modules, plus base styles.",
   "type": "module",
   "repository": {

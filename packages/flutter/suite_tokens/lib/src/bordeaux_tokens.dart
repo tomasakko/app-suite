@@ -18,18 +18,18 @@ abstract final class BordeauxTokens {
   static const colorScrim = Color(0x80000000);
   static const colorTextSecondary = Color(0xFFD9D9D9);
   static const colorTextMuted = Color(0xFFC8A6AB);
-  static const colorAccent = Color(0xFF8E4350);
-  static const colorAccentAlt = Color(0xFF8E4350);
-  static const colorOnAccent = Color(0xFFFFFFFF);
+  static const colorAccent = Color(0xFFF0C265);
+  static const colorAccentAlt = Color(0xFFF3A9C0);
+  static const colorOnAccent = Color(0xFF2A1418);
   static const colorSurfaceSolid = Color(0xFF5E2A33);
   static const colorNav = Color(0xFF2A1418);
   static const colorTrack = Color(0xFF5E2A33);
-  static const colorGain = Color(0xFF5FD49A);
-  static const colorGainBg = Color(0x1F5FD49A);
-  static const colorLoss = Color(0xFFFF8A7A);
-  static const colorLossBg = Color(0x1FFF8A7A);
-  static const colorWarning = Color(0xFFFFD166);
-  static const colorWarningBg = Color(0x1FFFD166);
+  static const colorGain = Color(0xFF9ED48A);
+  static const colorGainBg = Color(0x1F9ED48A);
+  static const colorLoss = Color(0xFFFF9480);
+  static const colorLossBg = Color(0x1FFF9480);
+  static const colorWarning = Color(0xFFFFB35C);
+  static const colorWarningBg = Color(0x1FFFB35C);
   static const colorFocus = Color(0xFFFFFFFF);
 
   /// Headings in shared components
