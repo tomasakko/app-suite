@@ -9,7 +9,7 @@ import 'suite_style.dart';
 /// [SuiteStyle] attached as theme extensions.
 ///
 /// Fonts are not bundled here: the app bundles the families its theme uses
-/// (cyber: Silkscreen + Chakra Petch; the others: Kiwi Maru) under those
+/// (cyber: Silkscreen + Chakra Petch; the others: Nunito) under those
 /// exact family names.
 abstract final class SuiteTheme {
   static ThemeData cyber() => build(SuiteColors.cyber, SuiteStyle.cyber);
