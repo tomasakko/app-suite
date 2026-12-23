@@ -33,8 +33,8 @@ abstract final class DarkBlueTokens {
   static const colorFocus = Color(0xFFFFFFFF);
 
   /// Headings in shared components
-  static const fontHeading = 'Kiwi Maru';
+  static const fontHeading = 'Nunito';
 
   /// All other text in shared components
-  static const fontText = 'Kiwi Maru';
+  static const fontText = 'Nunito';
 }

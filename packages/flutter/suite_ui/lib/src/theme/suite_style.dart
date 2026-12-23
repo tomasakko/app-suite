@@ -27,7 +27,7 @@ class SuiteStyle extends ThemeExtension<SuiteStyle> {
   );
 
   /// Grey, Bordeaux and Dark blue (Dragon These Dungeons): rounded panels and
-  /// pill buttons on a flat background, Kiwi Maru everywhere.
+  /// pill buttons on a flat background, Nunito everywhere.
   static const rounded = SuiteStyle(
     cutCorners: false,
     lightRays: false,
