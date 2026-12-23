@@ -18,18 +18,18 @@ abstract final class GreyTokens {
   static const colorScrim = Color(0x80000000);
   static const colorTextSecondary = Color(0xFFD9D9D9);
   static const colorTextMuted = Color(0xFFB7B7B7);
-  static const colorAccent = Color(0xFF929292);
-  static const colorAccentAlt = Color(0xFF929292);
-  static const colorOnAccent = Color(0xFFFFFFFF);
+  static const colorAccent = Color(0xFFFFB866);
+  static const colorAccentAlt = Color(0xFF8FDCD0);
+  static const colorOnAccent = Color(0xFF2D2D2D);
   static const colorSurfaceSolid = Color(0xFF626262);
   static const colorNav = Color(0xFF2D2D2D);
   static const colorTrack = Color(0xFF626262);
-  static const colorGain = Color(0xFF5FD49A);
-  static const colorGainBg = Color(0x1F5FD49A);
-  static const colorLoss = Color(0xFFFF8A7A);
-  static const colorLossBg = Color(0x1FFF8A7A);
-  static const colorWarning = Color(0xFFFFD166);
-  static const colorWarningBg = Color(0x1FFFD166);
+  static const colorGain = Color(0xFF8FE0A0);
+  static const colorGainBg = Color(0x1F8FE0A0);
+  static const colorLoss = Color(0xFFFFB3A6);
+  static const colorLossBg = Color(0x1FFFB3A6);
+  static const colorWarning = Color(0xFFFFD866);
+  static const colorWarningBg = Color(0x1FFFD866);
   static const colorFocus = Color(0xFFFFFFFF);
 
   /// Headings in shared components

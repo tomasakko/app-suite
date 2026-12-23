@@ -11,9 +11,9 @@
 
 **States:** Enter submits (it's a form); Escape cancels; buttons hover brighter and show a focus ring.
 
-**Tokens:** `color.scrim`; `color.surface` (body), `color.bg` (frame and heading bar, plain buttons), `color.highlight` (primary button), `color.field` / `color.field-text` (text fields), `color.text`; `radius.panel` (dialog), `radius.pill` (buttons), `shadow.float`; `font.heading` (heading), `font.text`.
+**Tokens:** `color.scrim`; `color.surface` (body), `color.bg` (frame and heading bar, plain buttons), `color.accent` on `color.on-accent` text (primary button), `color.field` / `color.field-text` (text fields), `color.text`; `radius.panel` (dialog), `radius.pill` (buttons), `shadow.float`; `font.heading` (heading), `font.text`.
 
-**Per theme:** rounded themes as above. Cyber: `cut.lg` corners instead of `radius.panel`, `border.hairline` edge, primary button `color.accent` on `color.on-accent` (follow-up for the Angular version).
+**Per theme:** rounded themes as above. Cyber: `cut.lg` corners instead of `radius.panel`, `border.hairline` edge (follow-up for the Angular version).
 
 **Accessibility:** `role="dialog"`, `aria-modal="true"`, labelled by the heading. Focus ring 2px `color.text`.
 
