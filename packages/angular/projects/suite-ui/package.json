@@ -1,6 +1,6 @@
 {
   "name": "@tomasakko/suite-ui-angular",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "App suite components for Angular, built from the suite's component specs.",
   "repository": {
     "type": "git",
