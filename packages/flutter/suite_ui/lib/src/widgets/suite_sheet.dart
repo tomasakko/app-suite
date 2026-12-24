@@ -27,7 +27,8 @@ Future<T?> showSuiteSheet<T>({required BuildContext context, required WidgetBuil
       barrierColor: colors.scrim,
       constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * _phoneMaxHeight),
       shape: style.panelShape(side: edge),
-      builder: builder,
+      // useSafeArea leaves the bottom out, where Android's navigation buttons are.
+      builder: (context) => SafeArea(top: false, child: builder(context)),
     );
   }
 

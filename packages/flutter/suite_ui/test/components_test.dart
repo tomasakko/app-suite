@@ -148,7 +148,11 @@ void main() {
     });
   }
 
-  Future<void> openSheet(WidgetTester tester, Size screen) async {
+  Future<void> openSheet(
+    WidgetTester tester,
+    Size screen, {
+    Widget content = const SuiteSheetHeader(title: 'BTC news', subtitle: '3 articles'),
+  }) async {
     tester.view.physicalSize = screen;
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
@@ -157,10 +161,7 @@ void main() {
         theme: SuiteTheme.cyber(),
         home: Builder(
           builder: (context) => TextButton(
-            onPressed: () => showSuiteSheet<void>(
-              context: context,
-              builder: (_) => const SuiteSheetHeader(title: 'BTC news', subtitle: '3 articles'),
-            ),
+            onPressed: () => showSuiteSheet<void>(context: context, builder: (_) => content),
             child: const Text('open'),
           ),
         ),
@@ -180,6 +181,15 @@ void main() {
     await tester.tap(find.byTooltip('Close'));
     await tester.pumpAndSettle();
     expect(find.text('BTC news'), findsNothing);
+  });
+
+  testWidgets('showSuiteSheet keeps its content above the system navigation bar', (tester) async {
+    const barHeight = 48.0;
+    tester.view.padding = const FakeViewPadding(bottom: barHeight);
+    tester.view.viewPadding = const FakeViewPadding(bottom: barHeight);
+    await openSheet(tester, const Size(390, 844), content: const SizedBox.expand(key: Key('all')));
+    expect(tester.getRect(find.byType(BottomSheet)).bottom, 844);
+    expect(tester.getRect(find.byKey(const Key('all'))).bottom, 844 - barHeight);
   });
 
   testWidgets('showSuiteSheet is a side panel on the right on desktop', (tester) async {
