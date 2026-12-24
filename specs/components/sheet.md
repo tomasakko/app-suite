@@ -14,7 +14,7 @@
 
 **Per theme:** cyber: clipped corners and the `border.strong` edge (left edge on desktop). Rounded themes: rounded top corners, no edge.
 
-**Placement:** above everything, the app's navigation bar too. On desktop the content starts `space.6` from the top, where phones have the drag handle.
+**Placement:** above everything, the app's navigation bar too. On desktop the content starts `space.6` from the top, where phones have the drag handle. The fill runs to the bottom edge of the screen, but the content stops above the system navigation bar.
 
 **Accessibility:** modal (focus stays inside until closed); the title is a header; the close button is labelled.
 
